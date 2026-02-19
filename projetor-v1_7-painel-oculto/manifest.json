@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Projetor (Painel oculto no 2º monitor)",
+  "version": "1.7.0",
+  "description": "Painel aparece na tela principal, mas é ocultado automaticamente durante a projeção.",
+  "action": { "default_title": "Mostrar painel" },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["tabs","windows","system.display","storage","tabCapture","scripting"],
+  "host_permissions": ["<all_urls>"]
+}

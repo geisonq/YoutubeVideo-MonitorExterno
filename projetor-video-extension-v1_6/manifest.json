@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Projetor 2º Monitor + Fullscreen (Painel)",
+  "version": "1.6.0",
+  "description": "Mostra um painel na página com botões para abrir projetor no 2º monitor e colocar em fullscreen.",
+  "action": { "default_title": "Mostrar/ocultar painel" },
+  "background": { "service_worker": "background.js" },
+  "permissions": [
+    "tabs",
+    "windows",
+    "system.display",
+    "storage",
+    "tabCapture",
+    "scripting"
+  ],
+  "host_permissions": ["<all_urls>"]
+}

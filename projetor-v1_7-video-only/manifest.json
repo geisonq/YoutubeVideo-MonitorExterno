@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Projetor (Somente Vídeo)",
+  "version": "1.7.0",
+  "description": "Projeta somente o vídeo (captureStream), sem UI da página.",
+  "action": { "default_title": "Projetar vídeo" },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["tabs","windows","system.display","storage","scripting"],
+  "host_permissions": ["<all_urls>"]
+}

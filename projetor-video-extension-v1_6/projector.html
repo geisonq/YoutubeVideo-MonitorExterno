@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Projetor</title>
+<style>
+html,body{margin:0;width:100%;height:100%;background:#000;overflow:hidden;}
+video{
+  position:fixed; inset:0;
+  width:100vw; height:100vh;
+  object-fit:cover; background:#000;
+}
+#ui{position:fixed; right:12px; bottom:12px; display:flex; gap:8px;}
+button{
+  background:rgba(0,0,0,.6);
+  color:#fff;
+  border:1px solid rgba(255,255,255,.2);
+  padding:8px 12px;
+  border-radius:10px;
+  cursor:pointer;
+  font:13px system-ui,Segoe UI,Arial;
+}
+#hint{
+  position:fixed; left:12px; bottom:12px;
+  padding:8px 10px; border-radius:10px;
+  background:rgba(0,0,0,.55); color:#fff;
+  font:13px system-ui,Segoe UI,Arial;
+  user-select:none;
+}
+</style>
+</head>
+<body>
+<video id="v" autoplay playsinline></video>
+<div id="hint">“Preencher” ocupa 100% (pode cortar). “Sem cortar” mostra tudo (pode sobrar borda).</div>
+<div id="ui">
+  <button id="fit">Sem cortar</button>
+  <button id="fs">Tela cheia</button>
+</div>
+<script src="projector.js"></script>
+</body>
+</html>
